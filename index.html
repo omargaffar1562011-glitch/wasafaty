@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مولّد وصفات جميل</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ad top"></div>
+
+  <div class="wrap">
+    <header class="card hero">
+      <div>
+        <h1>🍽️ مولّد وصفات ذكي وجميل</h1>
+        <p class="lead">أدخل المكونات — ستحصل على وصفة منظمة مع مكونات وخطوات وتقديم</p>
+      </div>
+      <div class="badge">وصفات سريعة</div>
+    </header>
+
+    <section class="card controls">
+      <div class="inputs" id="inputs">
+        <input class="ing" placeholder="اكتب مكونًا..." />
+        <input class="ing" placeholder="اكتب مكونًا..." />
+        <input class="ing" placeholder="اكتب مكونًا..." />
+      </div>
+
+      <div class="actions">
+        <button id="add" class="btn ghost">➕ إضافة خانة</button>
+        <button id="generate" class="btn primary">✨ توليد الوصفة</button>
+      </div>
+
+      <div id="loader" class="loader hidden" aria-hidden="true"></div>
+    </section>
+
+    <section id="resultCard" class="card result hidden" aria-live="polite">
+      <h2 id="recipeTitle">📖 وصفتك</h2>
+      <div id="recipeBody"></div>
+      <div class="result-actions">
+        <button id="copy" class="btn ghost">نسخ</button>
+        <button id="download" class="btn ghost">تحميل</button>
+      </div>
+    </section>
+
+    <footer class="card foot">
+      <p class="muted">نصيحة: استخدم 2–8 مكونات للحصول على نتيجة دقيقة. لا تضع مفتاح API في صفحة عامة.</p>
+    </footer>
+  </div>
+
+  <div class="ad bottom"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

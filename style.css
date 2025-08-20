@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+:root{
+  --bg:#fff7f1;
+  --card:#ffffff;
+  --muted:#7a6b58;
+  --accent:#ff7a45;
+  --accent2:#ff5a1f;
+  --soft:#fff6ef;
+  --shadow:0 10px 30px rgba(16,24,40,0.08);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Cairo',system-ui,Arial,sans-serif;background:linear-gradient(180deg,#fffaf2,#fff7f1);color:#3b3529;direction:rtl}
+.ad{height:84px;background:linear-gradient(90deg,#f2f2f2,#ececec);margin-bottom:12px}
+.wrap{max-width:860px;margin:18px auto;padding:12px}
+.card{background:var(--card);border-radius:14px;padding:18px;margin-bottom:14px;box-shadow:var(--shadow)}
+.hero{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.hero h1{margin:0;font-size:24px}
+.lead{margin:6px 0;color:var(--muted)}
+.badge{background:linear-gradient(90deg,#ffd59b,#ffb47a);padding:8px 12px;border-radius:8px;font-weight:700;color:#6b3b0c}
+
+.controls .inputs{display:flex;flex-direction:column;gap:10px}
+.controls .ing{padding:12px;border-radius:10px;border:1px solid #efe6df;font-size:15px;background:#fff}
+.actions{display:flex;gap:10px;justify-content:center;margin-top:12px;flex-wrap:wrap}
+.btn{padding:10px 16px;border-radius:10px;border:none;cursor:pointer;font-weight:700;box-shadow:0 6px 20px rgba(16,24,40,0.06)}
+.btn.ghost{background:#fff;border:1px solid #efe6df;color:#3b3529}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff}
+.btn:hover{transform:translateY(-3px);transition:transform .12s}
+
+.loader{width:56px;height:56px;border-radius:50%;border:6px solid #f4f4f4;border-top-color:var(--accent);margin:16px auto;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.result h2{margin-top:0}
+#recipeBody{padding:8px;background:linear-gradient(180deg,#fff,#fff6f0);border-radius:10px;border:1px solid #f1e6dd}
+.recipe-section{margin:10px 0}
+.recipe-section h3{margin:0 0 6px 0;font-size:16px}
+.ingredients-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+.ingredients-list li{background:#fff;padding:8px;border-radius:8px;border:1px dashed #f1e1d5;display:flex;justify-content:space-between;align-items:center}
+.steps{counter-reset:step;padding-left:0;margin:0}
+.steps li{list-style:none;margin:8px 0;padding-left:12px;position:relative}
+.steps li:before{counter-increment:step;content:counter(step);position:absolute;left:-36px;top:0;background:var(--accent);color:#fff;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700}
+.result-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:12px}
+.foot{font-size:13px;color:var(--muted);text-align:center}
+.hidden{display:none}
+
+@media (max-width:600px){
+  .hero{flex-direction:column;align-items:flex-start}
+  .badge{align-self:flex-end}
+}
